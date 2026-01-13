@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Печенье с предсказанием</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .cookie {
+            font-size: 120px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .cookie:hover {
+            transform: scale(1.1);
+        }
+
+        .prediction {
+            margin-top: 30px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="cookie" id="cookie">🍪</div>
+    <div class="prediction" id="prediction">едь в Москву</div>
+</div>
+
+<script>
+    const cookie = document.getElementById('cookie');
+    const prediction = document.getElementById('prediction');
+
+    cookie.addEventListener('click', () => {
+        prediction.style.display = 'block';
+        cookie.textContent = '🥠';
+    });
+</script>
+
+</body>
+</html>
